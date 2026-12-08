@@ -45,7 +45,9 @@ var NAVTREE =
         ] ]
       ] ]
     ] ],
-    [ "mod", "md_README.html", null ],
+    [ "MOD", "md_README.html", [
+      [ "QUALITY ASSURANCE PRACTICES", "md_README.html#autotoc_md15", null ]
+    ] ],
     [ "Todo List", "todo.html", null ],
     [ "Data Structures", "annotated.html", [
       [ "Data Structures", "annotated.html", "annotated_dup" ],

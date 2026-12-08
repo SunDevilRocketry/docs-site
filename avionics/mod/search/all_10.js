@@ -22,7 +22,7 @@ var searchData=
   ['math_5fvector_5fmagnitude_19',['math_vector_magnitude',['../math__sdr_8c.html#a5baf577afc0ddc4b5ab32c29585e70c5',1,'math_vector_magnitude(VECTOR_3F vector):&#160;math_sdr.c'],['../math__sdr_8h.html#a5baf577afc0ddc4b5ab32c29585e70c5',1,'math_vector_magnitude(VECTOR_3F vector):&#160;math_sdr.c']]],
   ['math_5fvector_5fnormalize_20',['math_vector_normalize',['../math__sdr_8c.html#a1c8c695b0f70202d2af9bd1ddb601a15',1,'math_vector_normalize(VECTOR_3F *vector):&#160;math_sdr.c'],['../math__sdr_8h.html#a1c8c695b0f70202d2af9bd1ddb601a15',1,'math_vector_normalize(VECTOR_3F *vector):&#160;math_sdr.c']]],
   ['math_5fvector_5fscale_21',['math_vector_scale',['../math__sdr_8c.html#a431e7f24ecb0bd5f2d96ba4b0bc2d12d',1,'math_vector_scale(VECTOR_3F vector, float scalar):&#160;math_sdr.c'],['../math__sdr_8h.html#a431e7f24ecb0bd5f2d96ba4b0bc2d12d',1,'math_vector_scale(VECTOR_3F vector, float scalar):&#160;math_sdr.c']]],
-  ['mod_22',['mod',['../md_README.html',1,'']]],
+  ['mod_22',['MOD',['../md_README.html',1,'']]],
   ['mod_20library_20documentation_23',['Mod Library Documentation',['../index.html',1,'']]],
   ['mod_20library_20software_20requirements_20document_24',['SDR &quot;mod&quot; Library Software Requirements Document',['../md___reqs_2srd.html#autotoc_md0',1,'']]]
 ];

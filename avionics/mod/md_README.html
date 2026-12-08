@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Mod Library: mod</title>
+<title>Mod Library: MOD</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -89,14 +89,28 @@ $(function(){initNavTree('md_README.html','',''); });
 </div>
 
 <div><div class="header">
-  <div class="headertitle"><div class="title">mod </div></div>
+  <div class="headertitle"><div class="title">MOD </div></div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="autotoc_md14"></a></p>
-<p>Sun Devil Rocketry's general embedded library. Contains common libraries used throughout our firmware. </p>
+<p>The mod library is a platform-independent utility library written in C that is used throughout SDR’s embedded C code. The library is composed of “components”, which are smaller libraries with dependencies on each other. Components may be further broken down into modules based on complexity.</p>
+<p>Historically, the “mod” library was the sole common library at SDR used to house drivers and utilities side-by-side for use across projects. As of version 3.1.0, it has been made completely independent of external components except for any C standard library implementation.</p>
+<p>The components in “mod” are optimized for embedded projects that run in low-power, low-memory, and low-speed environments. It is designed to be integrated into safety critical projects and follows SDR’s highest standard for software quality assurance. No dynamic memory allocation is used – all memory is scoped statically, on the stack, or provided by the integrating project.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md15"></a>
+QUALITY ASSURANCE PRACTICES</h1>
+<p>The primary guiding standard for this project is the <a href="https://docs.google.com/document/d/18T5YLIsYWkMpDS0G6ab43WqmqcFqEYc4my6OPZia8H4/edit?tab=t.0">SDR Software Quality Assurance Standard</a>. This version of the library is intended to be used across all software projects, so it is certified as “Safety Critical”.</p>
+<p>However, as a library, this project is unable to determine how it is used and is therefore unable to analyze its own hazards. Hazard analysis shall be performed by the integrating project. The architectural guidance for this project is therefore to let error handling be performed by whichever project is calling into it.</p>
+<p>The mod library was designed so that no component sits on the system boundary. Validation is performed on “public” inputs to the library to prevent memory access faults and other memory related issues. Thus, the security surface of this software project is considered to be negligible. </p>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
 </div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
